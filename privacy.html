@@ -1,42 +1,86 @@
 <!doctype html>
 <html lang="en">
 <head>
+<meta name="robots" content="noindex, nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>StediSuite preview</title>
+<title>Privacy — StediMail and StediSuite</title>
+<meta name="theme-color" content="#373a2b">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <style>
-body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#F6F5F1;font:18px/1.5 system-ui,sans-serif;color:#16211F}
-form{background:#fff;border:1px solid #E2E0D8;border-radius:18px;padding:40px;display:flex;flex-direction:column;gap:16px;width:min(380px,86vw)}
-h1{margin:0;font-size:26px}
-input{font:inherit;padding:14px 16px;border:2px solid #9AA8A5;border-radius:10px}
-button{font:inherit;font-weight:600;padding:16px;border:0;border-radius:12px;background:#14514A;color:#fff;cursor:pointer}
-#err{color:#A1300F;min-height:1.5em;margin:0}
+  body { margin: 0; background: #16181c; color: #e8eae0; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header { background: #373a2b; padding: 18px 24px; }
+  header a { color: #eef0e4; font-weight: 700; font-size: 1.3rem; text-decoration: none; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 24px 64px; }
+  h1 { font-size: 1.8rem; margin: .6em 0 .2em; }
+  h2 { font-size: 1.2rem; margin: 1.8em 0 .4em; color: #d9e8a6; }
+  a { color: #b9d27a; }
+  .muted { color: #a4a896; }
+  li { margin: .25em 0; }
 </style>
 </head>
 <body>
-<form id="f" hidden>
-<h1>StediSuite preview</h1>
-<label for="pw">Password</label>
-<input id="pw" type="password" autocomplete="current-password" autofocus>
-<button type="submit">Open</button>
-<p id="err" role="alert"></p>
-</form>
-<script>
-const P = { salt: 'Xzq7HYYb+0DRptLfXIXx8Q==', iv: 'R3ih0nMAzbLlwSLR', data: '9/myZ+Hh/JwU42dvYoGzV6i0dXxYWmEiqtUDsZ/MnwqVWE3stZZDPkK5JXtqVTu6cTMebXWT3ktkCHz/S+GsU4w1UmCGcIdEXeIttY+zQ/nfNuCSOPZw+2EvdVPeGJaKm7vlLyMzIcPNTnzJcxTyKHpvzJoUoJjgQ6G95EUjKoZzK00HzeFkwA+NO1gjyZ9CyQQHw1toBQCDkruQXAZMfeP+3ba0pSxL9dFksnd3CMBbqy7VoQ1BLk0yfjCB7KS7JGaSs/ea8s6WRcAHKuQTOY5VLKoeTj3a7kEjQCk9QSrLpwoDwvUt1UVmH6dy+fucL50X801+ZuHWfz7s5lX+WFgOt9mt1RZxviF2qZux+GRhil0YYPdzye1OeBe+oqIhTxqECxfwSPolThlzlUVUCnI9yoNnaW/xs4cnMfGkliKSWJw2s6BViZydyLGlHg99/lrfblNSjGat2oWwfcZo+1ZS5Q0y/Syk4DthM/Vyni5NSEGzc1CcYqBoPF4ghqwLOH/dvEWNECGQXkC+ilUk1PLxyl94Npbg+hidtOPPcJZBCpxwjy2UJlGnBGT+4CALYz+Zzc+ezj/LMIJOTIPPxiRJQVBXGG6i9TocgDbcwvmE472NLp2+d+dx+6VAthYuy0DpmqJJZnnysTgv1oIe0MD6iBx1XFAnk8HshS/Qdqs79BG70uoH0FkCoLelu6yq7/3vE6qaItXUCNrlEIkwTeZvEy6v1I9lA9tGvfbdM/AnFNcbMKdazSwT3Pj8dGPxYcslaPL6Wgfhy9AkGKhR/9i+DbxF2El35Nu0SllquP2UQmTzqPVms6PS66qtVkYFKpIZ5PJODpWaR12GvIa1TDfwcTP4yxiaEzeEAxmNRqD6EQnNSCuq5adUPaqyifFaMNrnrQ9XPqx4reM4awSYFgT7gVUFNLQbPN3zi26/tDmkI1NeW5azo7OJFMNBYmGPKGyP3KDwPBp/tvHkzhUlvUko082IX1G2NRzy+AUFTOUOoj0XVPnliALKAKuUIZ+qf1fuUDBbWEJEKjhhntwdKC11D4NvrUsKF6C6/goChFIzXlQvzTrY3P69At2gTf7IfIrOWwjkUCsCcUD8kcBh5ADvhkeKZFN0aG6J1ktpbCgLhjplJQGE/yBz8XkBBJ9YFtzmd/qL1Wm9JMF+ucrKtNW/sWdDvZbk+LDjFrj7bLxxkcKUfJ9U76trhb81C6iaYgDtHOgbWu8XGzgZVug7+ItSljmgBQma+di//GVwpba01Hofbuma4eh0lbQ9s4QdTAve9IlrZ4daqtQ9YKjtub3eNCa8arlRKUKeAEERNAiOsjxx96K/V+xb8W2E/jT0sdsugo0CcpWGLkSZpPoH3AwFuf0OV2J8ydYs76H4EeeDeT1RpB36I4IU4Ag25njNj66KL2db1VAec+F/JIloVRKI16HZFo4XwvJ+75CTD06OLzbOPp6+V3Fo14afVlqj0mFVA24cqGx0Kb+J17KzzQfGmd5lRJDbe9+j98iqNQGY2wAGePY64w5KE87qIZkLFVp72IiXuMgUf5htt3vkTj4vmMf9n5CZkOeYKqqqxxuE6pE2ClJACmqF3cu6tauaPaKfm6N86jaH6r/QmlOs0NEMFu4MCGOhKnLxA4gPh/kllrzh8yEdwkK30k6hQWizEQ+LLxsidBHFVq32TPlNGGvX2SYcLk51f2PyLyM3gXj4OnhNiWJM4TJQgKN+wEQXXDbPoDVtGlyxGpfZ5vsXPKf9uuimG7oJOsi2MySqLqqHutE9k5q0GPPTeFoSPkHHJhEy4GXJNzb4CcRi+S4tGvSJQFa1/d7+fN9DiAuo8S5r/FeF0tgoNr4K9sowfZyw4M9JA18AB8jLPxxaK8I974yGvGdJMSu+DSp2tplqsQaraldOJl5hrSXrBkyR/1VL8Ts8fe2piMZpVJ+TSj4ULSzHAPJ6RZqRa5Rnv1l4R/HWBfgFEFJqTvqmZXP0OkNMO6z/TDF4dBwDmrzPMf6En0cV0DnvdDatHJicNFAooFopo+6/10F58iPxajy7//fEz7CnTU8PN2PPT05ZPXU3yAm8NRUOqn+Vj36+8oTO7+jHf7AFNHbOSnSIQ8GCS1nNIGBZZBx7Tsp1O6T70r6KuEq37D+d0CQ60tW2Lu1rsq8peyhcJfQ6LUB1Y+a9zFOjBccVBRiel70i4KCsUPLwZQJ4fUB2rTTRPKuJRiSxLZXzQO+R+uOGOVpIQ6zqtdMMdj1m9j+ZGBqR5Nz5aigAlEDeYoXO7QZsJ8w+S/tdtuABjDq1XON1+uIYy1bcKrklwb+Iz1wy0QATodwhs0xbE8IGM1/jXlEuQm0M4jt4oGu6mJ+hrvzaNcgkhpE9ERwaVtrwR1KOnN9vczbm1Dv8DL0DL+Fey7kQMszYJaRBF96xuKscWRLmMh+G3EV+SelHVgasMohGVJtjNfF7BqRwoLoUIfnP2pvz5DZRzpZM8TuN4bZn06TVl/bEn7p1W9JKIZwpzoe9oJRnxGG9C3x/ztZXdhVMvBEv0aPKegAZ5Lt+IgVe4hANFOCqXPIpX0Gmfz8ihkInkbJCPqrtLMS7ufcWCYs88MaiO98Dh02TzDEKg0+2chIGx18OiXnoacWKsEnxRe7R1lerW44SiVfoBMZKoqG+idhKRp8fsZBoZwn96K+M0W/o8lNONTdJ9590TYtY8eUZzcURpFK1CQDW0uQFjXe7IhCrF5w/GMrUI3MuZP1MrGrc4FuoYMc+68wJ27V1qEptxe1Y4KE7Uj1QbxQXujznJXYuMyaWioeWrO9YiiPwlgWI5vusUA96i1k/8x3c8cd6SN96B4Q00sns3tkpw7PtSDER/8+bdXGSSiqggK8CgccdqsDZ6CyDsfzv1Dxsnzex9d93yWqwAM5O7tOgagP+CsCQzxTYvINDVre7ICCDNn3f4gmgtXdhUnzslVNM5uiyUs8iFZKwOb/AvZzxwh/iLn4t8AK+RjZAGq3gFYa1qvJQ/LLjMTh9/DHyl5HPbJx2oM/1YP+8vhw2+xP9dEURJbZzqzK8iLZxtdMNhj3xC3L9/t2HNpV64K2IK1aP1nD9+6/v3c3xbAgdRWNEDPhw9/bHFh+ZutKJG2kawizn0Fh9RqjGm4to+spQDUHniiw0H6W0pzyyH1lx5B7YoK+GMfxbByFMfqHUKPZqGPhf5U7A55zqUP6sbc1S1tE01emR4c3f62zprvouJlgMeC6OjkvogkH0tg262mzTgcl45YMFdDrLel7ot6UEoYv57+CRnGc+f8MbaojaUMAtq41fDdPHpInWuQCC8CdY/smbHw7lLVYss70MiwM9qiwInuyRr0NxVbx+meOZ9+rcMZc2v6y11zP6pQJxmTMkZRVdGGYNrgt8Q0o/mZCWQu5joWHAr96ojiAxjL/fM0C4RZRNFToXVl2eqyDb6uqGQSX5esImHab8XrrIQXB1gK7tq2qG9XQObyJDlLKoW+rbEhJz7kz8rAu2s2cQMG9wP5GK16dWlF6ij+ir5THIxh3Z1Y8deXGeC1wp1SEO6merpFqAoFV8ld9rYD42KQ0dhjhxi4+uHfklA91gw4OPCf4p2j0VvIgsODfBf0VjejSzzGYxRaSDfCMDbIA7xqhEuE/hwDSc8CxKCZGvZRCtw2HZya5qGFx05ooBhskvdhulFLGA9YM8D9NxebO35qzX+bb6WrcDjRKiIT8xfqcYzstXeNhhQQfSQqA7d73XCSKTPNzsQVz6Q3Mv13HCX1vKOzY2MbsvZ7pLtJvvF6UIC3wlhh47tLwIHdkLqRsdH4BPr81WHaQdYmghcF11hjNeNpInyJeu/wPJ1UJpAO0zXLW2VtImDzxNt7yvmEKq+5lGmfFILWdqZWr3GGDytMFVJTd9qqlXqYJB9rbwvBwWWvn6B22KNac1JXaXFcEruMFxXxb1j9Pk85GkMSGCNNkIK+EYu0oMYTB/uUyBkpN6RbkyverA02CgfL9HIGlW1RTReWwkmV6mfCEiLbuVJygfJ37QK1IiPFkNbkS+/mUPUur+GoOY5v84u+TvHtfQz4UAW7UIZ1lvJmeLT6KAnzDFBYVLBSiIgWi4MQrTAjsjt5KkotjwSgO61Z/SYbrOOV07orfkJxVBis8MEEJT9bPCwNY42vw2ZWYuDC7S0ZIpGYMLFmJXKKSTmUd6s9YvifwR/14J6XTTfyl8bNxzzH1sZCMa2J6ikR0hwtidkbdcIZxelsgN2laPnHYm79d+DN+/LMKOdYOzVhYyflulzf9jkpOLPPo71kHKUQXcrFGBnj42XtjkI3qcdH9xOPlmRTpaw3ZzWYdICNxYvC0AL/SXheAp/1WWGUnlVLHiMrEMAlwLECcKeHbmXUi6CGusjvhcrRVwW5T0tOm7Gbg5VCrpUkbzas0qEHHoT5ucKAz7qwO3zM+JlxekBrX75O0Yce7zeJFbYglFbROYQNAO9/+vgTqt8MRosPlfcqeKMt3+qo7sMDMkdpfSgJSQxrR2OJ35ZHIqvIkqpyFXWtwv9XLBeiIW4KIRZJNLBrCaeW/ui4Cb7KBmiRYd65XF3oQKJLupsPW92g29HsD9VuwLMvZzW2RH8AyuHIlJccAYOq+vRhgOUanlgXQvIx2fzdxHqD1N2h1XdwEntDQMR1Env4pjBP9TzofQ3ixWuc2opIVhg+agIxW6dZx853u5XSwuwMk+db5OH2+SgqIWbzeL/1FfGpCqkL+fivroK/CftmITWazcz6h1DzR1HPg8c4HFWKcyAcwSaFjMN1impSR00ZsL8rTBbQSf+7sL+D8umMF5mdcapZRL018e9YNDQxhkHwyZ9OJ/nK05r9QqM5jiW2NddKuQrY7PC5O/v0z56rOaOvmUUqtCQomOfqLIAMtjq+rZ3tL1mYWmKzTSu5B0mAc21aI13U/MKWscG2G8ZNHiIXSVZ01wPgfBN+gZKKrhTKovP47wmR/EsJo7Me/m2tSNA1Cf8KVCTAdAU2wbKfWJIhdWNiDr74zg9vag3ERvn7A7wvEOrtYrLthJ24ODL4iBXgwGb5QO2tDk4cRumlarbJhu+/pFBQR7U9jCqS/rf+CYoATQ4UQKYLeqx/mq5TBR6RjLDD/8KR3VgsG4L5xSEHYtcqTxvjR5GWjuicgLra7c6amO+O3EBlCfUtWzxggbs1SuRHT+fRq7BXHW0co70HnDMCzzhFIkjWGbNdLzkIQ/1RSTMC3GhR1fa6sPF531lHnDcuYZhq/6rCcqOoWsXDfWLgwKfNLyeWX/YmMonpbSDrBsrHV3IIF0zTno8HXy+6MZX7g5yPPeNP6K+gxtc7roPhO0pb5/hHZffuHc9P1v6dxhUTRaL69lhhasVKC7cyaCAQws9gI63gEVZkELD6j8z4mY6Un1W9BXB+Yq1xqRknN9UpxX79mHbEdoXkB0h5dEJfxFOjCulB41MF5fcr2VUQYnXJ9gT9+agdM8hoCi+RZFQOWa+pWnVQNcnng8Q0YVjBJOSXx1eQ7Yo3u3WUSgMl1Nk+HpSZHvpL1GygSK6zVB6cFG0ryYJRbWzoe/qghXHiVJz3ufvbESRj77SwdGJjrsEwtWLrPoPmGPGxQqbNCtRfahUaPAP/k7Akg9TFGCX+OrAzPFzNIgiFnR3JJiOt1oslWDwwqNnKF6IHE6zbxnd8VjV4BV4ryC5HOuevZcgZCyH0110XJT+0jTxfO/BrWpIZjV8Hw9p4RCSatg9XcoYjWY7ecIKkQMx75TZznqBBF3kvQ5WlYCjj0vszpOgSgpoQNNw7h0DqlHuqghrIZZIrLaFlNUGP+KEJhiP1jHd9heK3NGjNn5YGuhrJC65dEfE/Dpo5CsylwOcdBmPu36UyOZAq/CUupUPOmZSY8eZkygNULdN7qyUAqPG17sgtEzIZbnEK8AwXAVQGVPuMdDKdGEMnzGReN14KjEGAKosuh5Y6ohuXaKalhAc8UaPwaEQASR5WJNW6B9zYQfDwr5urvAfGMnRSmn9X5rLSjmCkg1Ea9drXFzdNLR5F5v3yTBBE2xKbaPyJrU8uEyjKhHkdxBSKMj6wGI/inqhwsXAQ73JMwq28Rooq1hJd34LEj/SS7x6Xb9QNS0QISZ4KHZEHNUQZLZxkPK1JVGY0hvS4Zba1kynKV6WIfCofS9ENWIZ0TmG3VcYwPpjQp4HSJRDb8VgkIpRXwmB8aQL0gKnEsZXoCeeg+lAojS7OFw29dude0IZgZQyi2HIfCDfqeZCCiZS6ErYHNxm7MTupw1o6oEakb5oQmQgjora2vEQy9288z37fuJaXe3l0CmF3IVfz9DskrQmGjPRKXmE+CzKkbUqCErgG8DC42dch2X0a1PX9DJNAOFKrDOGib5AzCnlNzggWgF8M6ZxgODokldMI87vlKFPCzUbFxj0955Ts2EM99ClhI5Y08nGovhkLB+jjtGgap0CubjS3YBuI4uiWZ4ck5V+2zowV4i86699JkHxxMfCKLCFWVFxLKm7eUG+nBHGH1xY/bi+ne0ch+JWyM8sVVmjculpPEkJYLKDZZfL4e6nh2IMdRyF7SEZ3UclLdjSFz7TPuglUzJ9snq5rM8smvgciR/WL0zpQTOEBkp4uGdUUF8n7OWbsUcMtTN2flx72ZAbZ/UF7rS92pWbZ/qKBE+ihH8A+4MZTgEdspIBcJXvkyQWa/YuWAkPzebyyUxtwyWNTl2OJxIbw7rJJ+/RrKwx2AupkbJ9MWwLO4lczOGWwJoWU3JnnF/YxVUaJ5/pBf5VeY8Oo2YjRcHBZbr3NG84SPsNxBelmxPmscBOItfAK6MB221FhcFjfpkIy02GBcKne7fM1B/PQ==', iter: 250000 };
-const u8 = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
-async function open(pw) {
-  const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pw), 'PBKDF2', false, ['deriveKey']);
-  const key = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt: u8(P.salt), iterations: P.iter, hash: 'SHA-256' }, base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
-  const html = new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: u8(P.iv) }, key, u8(P.data)));
-  sessionStorage.setItem('stedisuite-preview', pw);
-  document.open(); document.write(html); document.close();
-}
-const f = document.getElementById('f');
-const saved = sessionStorage.getItem('stedisuite-preview');
-(saved ? open(saved) : Promise.reject()).catch(() => { f.hidden = false; document.getElementById('pw').focus(); });
-f.addEventListener('submit', (e) => { e.preventDefault();
-  open(document.getElementById('pw').value).catch(() => { document.getElementById('err').textContent = 'That password did not work. Try again.'; }); });
-</script>
+<header><a href="./">StediMail</a></header>
+<main>
+<h1>Privacy</h1>
+<p class="muted">StediMail website and the StediSuite Chrome extension (StediMail, StediTask and StediNote). Last updated 2 December 2026.</p>
+
+<h2>The short version</h2>
+<p>StediMail and StediSuite run entirely in your own browser. Your email, contacts, tasks and notes go directly
+between your browser and Google. There is no StediMail server that receives, stores or reads them. We don't sell,
+share or advertise with your data, and we don't use it for anything except showing it to you.
+StediSuite only uses your email address when you give it permission.</p>
+
+<h2>What StediMail can see, and why</h2>
+<ul>
+  <li><strong>Your Gmail</strong> (read, organise and send): to show your mail as columns, move it between them,
+    and send what you write. Deleting mail permanently asks for one more permission the first time.</li>
+  <li><strong>Your contacts</strong> (read only): to suggest addresses while you write.</li>
+  <li><strong>A hidden StediMail folder in your Google Drive</strong>: StediTask keeps your task list there, and StediMail keeps a copy
+    of your settings, so both follow you to other computers and come back if you reinstall. StediMail can't see any of your other Drive files.</li>
+  <li><strong>Google Tasks</strong>, only if you turn it on in Settings: to keep your StediTask projects and Google Tasks in step.</li>
+  <li><strong>Files you attach</strong>: large attachments you choose can be uploaded to your Drive and shared by link.
+    StediMail can only see the files it uploaded.</li>
+</ul>
+<p>You choose what to allow in Google's own sign-in window, and you can withdraw it at any time at
+<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+<h2>What stays on your computer</h2>
+<p>To open quickly, StediMail keeps a copy of your recent email list (sender, subject, date and first line), your
+settings and your column layout in your browser's own storage on this computer. It is never sent anywhere. Removing
+StediSuite deletes it; for the website, clearing stedimail.com's data in your browser's settings does.</p>
+
+<h2>StediNote (Google Keep)</h2>
+<p>StediNote changes how the Google Keep page looks and works in your browser. Your notes stay in Google Keep and are
+not copied or sent anywhere. The names of photos you add through StediNote are remembered in your browser (and, if you use
+Chrome sync, in your Chrome account) so they can be shown on your notes.</p>
+
+<h2>Downloads</h2>
+<p>StediMail lists the attachments you saved with it. In StediSuite, the folder button asks Chrome where that download
+went, to open its folder. Nothing else in your downloads is read.</p>
+
+<h2>Feedback</h2>
+<p>The Feedback button sends your message to StediSuite's report box, a small Google script on StediSuite's own account,
+which files it in StediSuite's inbox. It is not sent from your Gmail. Before it is sent you see exactly what it contains:
+what you typed, technical details such as browser version and recent error messages,
+and a screenshot only if you add one. No email content is included.</p>
+<p>Your email address goes with it only if you leave it in the optional "Email me the answer" box (StediMail fills in
+the Gmail address you are signed in with; empty the box and none is sent). It is used only to answer you about that
+report: a thank-you for a request, or for a problem the steps to fix it or a note that we are working on it. If you
+reply to our answer, your reply is added to the same report. Your address is kept privately by the report box and is
+not published.</p>
+
+<h2>Google API Services User Data Policy</h2>
+<p>StediMail's use and transfer of information received from Google APIs follows the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+including the Limited Use requirements.</p>
+
+<h2>Children</h2>
+<p>StediMail is not directed at children under 13.</p>
+
+<h2>Changes and contact</h2>
+<p>If this policy changes, the new version will be posted here with a new date. Questions:
+<a href="mailto:beta@stedisuite.com">beta@stedisuite.com</a>.</p>
+</main>
 </body>
 </html>
