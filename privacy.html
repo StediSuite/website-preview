@@ -4,7 +4,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy — StediMail and StediSuite</title>
+<title>Privacy — StediSuite</title>
 <meta name="theme-color" content="#373a2b">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <style>
@@ -20,27 +20,29 @@
 </style>
 </head>
 <body>
-<header><a href="./">StediMail</a></header>
+<header><a href="./">StediSuite</a></header>
 <main>
 <h1>Privacy</h1>
-<p class="muted">StediMail website and the StediSuite Chrome extension (StediMail, StediTask and StediNote). Last updated 2 December 2026.</p>
+<p class="muted">The StediSuite Chrome extension (StediMail, StediTask and StediNote) and the StediMail website. Last updated 11 December 2026.</p>
 
 <h2>The short version</h2>
-<p>StediMail and StediSuite run entirely in your own browser. Your email, contacts, tasks and notes go directly
-between your browser and Google. There is no StediMail server that receives, stores or reads them. We don't sell,
-share or advertise with your data, and we don't use it for anything except showing it to you.
+<p>StediSuite runs entirely in your own browser. Your email, contacts, tasks and notes go directly
+between your browser and Google. There is no StediSuite server that receives, stores or reads them, and no AI reads
+your email. We don't sell, share or advertise with your data, and we don't use it for anything except showing it to you.
+The only things that ever reach us are the feedback reports you choose to send (see Feedback, below).
 StediSuite only uses your email address when you give it permission.</p>
 
-<h2>What StediMail can see, and why</h2>
+<h2>What StediSuite can see in your Google account, and why</h2>
 <ul>
   <li><strong>Your Gmail</strong> (read, organise and send): to show your mail as columns, move it between them,
     and send what you write. Deleting mail permanently asks for one more permission the first time.</li>
-  <li><strong>Your contacts</strong> (read only): to suggest addresses while you write.</li>
-  <li><strong>A hidden StediMail folder in your Google Drive</strong>: StediTask keeps your task list there, and StediMail keeps a copy
-    of your settings, so both follow you to other computers and come back if you reinstall. StediMail can't see any of your other Drive files.</li>
+  <li><strong>Your contacts</strong> (read only), including the people you have emailed: to suggest addresses while you write.</li>
+  <li><strong>A hidden StediSuite folder in your Google Drive</strong>: StediTask keeps your task list there, and StediMail keeps a copy
+    of your settings and your board notes, so they follow you to other computers and come back if you reinstall. Only StediSuite can see this folder,
+    and StediSuite can't see any of your other Drive files.</li>
   <li><strong>Google Tasks</strong>, only if you turn it on in Settings: to keep your StediTask projects and Google Tasks in step.</li>
   <li><strong>Files you attach</strong>: large attachments you choose can be uploaded to your Drive and shared by link.
-    StediMail can only see the files it uploaded.</li>
+    StediSuite can only see the files it uploaded.</li>
 </ul>
 <p>You choose what to allow in Google's own sign-in window, and you can withdraw it at any time at
 <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
@@ -52,8 +54,20 @@ StediSuite deletes it; for the website, clearing stedimail.com's data in your br
 
 <h2>StediNote (Google Keep)</h2>
 <p>StediNote changes how the Google Keep page looks and works in your browser. Your notes stay in Google Keep and are
-not copied or sent anywhere. The names of photos you add through StediNote are remembered in your browser (and, if you use
-Chrome sync, in your Chrome account) so they can be shown on your notes.</p>
+not sent anywhere. The one exception is your choice: when you turn a Keep list into a task, its items are copied into
+your StediTask list, in your own hidden Drive folder described above. The names of photos you add through StediNote are
+remembered in your browser (and, if you use Chrome sync, in your Chrome account) so they can be shown on your notes.</p>
+
+<h2>Opening Gmail</h2>
+<p>When you open Gmail on its own (by typing gmail.com or using a bookmark), StediSuite opens StediMail in its own
+window instead. To do this, a very small part of StediSuite looks only at the address of the Gmail page; it doesn't read
+the page or your mail. Links to a single email or to Gmail's settings always open Gmail as usual. You can turn this off
+in StediSuite's Settings.</p>
+
+<h2>Update check</h2>
+<p>About every 20 minutes StediSuite checks a small file on GitHub that says which version is the newest, so it can tell
+you when an update is ready. Nothing about you is sent; like any website, GitHub sees your computer's internet address
+when it answers.</p>
 
 <h2>Downloads</h2>
 <p>StediMail lists the attachments you saved with it. In StediSuite, the folder button asks Chrome where that download
@@ -63,7 +77,17 @@ went, to open its folder. Nothing else in your downloads is read.</p>
 <p>The Feedback button sends your message to StediSuite's report box, a small Google script on StediSuite's own account,
 which files it in StediSuite's inbox. It is not sent from your Gmail. Before it is sent you see exactly what it contains:
 what you typed, technical details such as browser version and recent error messages,
-and a screenshot only if you add one. No email content is included.</p>
+and a screenshot only if you add one. No email content is included, except anything that shows in a screenshot you add,
+so check it first.</p>
+<p>So that problems get fixed quickly, each report is also:</p>
+<ul>
+  <li>saved as an entry, with any screenshot, in StediSuite's private project on GitHub, where only the StediSuite team can see it;</li>
+  <li>read by an AI assistant (Claude, made by Anthropic), which looks at the report and StediSuite's code and suggests a fix.
+    A person at StediSuite reviews every suggestion before anything changes;</li>
+  <li>announced to the StediSuite team with a short phone alert, sent through the ntfy.sh notification service, that
+    shows the report's title.</li>
+</ul>
+<p>None of these is used for advertising or for anything other than fixing and improving StediSuite.</p>
 <p>Your email address goes with it only if you leave it in the optional "Email me the answer" box (StediMail fills in
 the Gmail address you are signed in with; empty the box and none is sent). It is used only to answer you about that
 report: a thank-you for a request, or for a problem the steps to fix it or a note that we are working on it. If you
@@ -71,12 +95,12 @@ reply to our answer, your reply is added to the same report. Your address is kep
 not published.</p>
 
 <h2>Google API Services User Data Policy</h2>
-<p>StediMail's use and transfer of information received from Google APIs follows the
+<p>StediSuite's use and transfer of information received from Google APIs follows the
 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
 including the Limited Use requirements.</p>
 
 <h2>Children</h2>
-<p>StediMail is not directed at children under 13.</p>
+<p>StediSuite is not directed at children under 13.</p>
 
 <h2>Changes and contact</h2>
 <p>If this policy changes, the new version will be posted here with a new date. Questions:
